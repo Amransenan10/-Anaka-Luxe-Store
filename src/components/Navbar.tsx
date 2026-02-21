@@ -17,8 +17,8 @@ export default function Navbar() {
       {/* Top Branding */}
       <div className="py-8 text-center border-b border-slate-50">
         <div className="inline-block border-2 border-rose-600 px-8 py-3 rounded-tl-[2rem] rounded-br-[2rem] shadow-sm">
-          <span className="text-4xl font-black text-rose-600 tracking-[0.2em]">LUXE ANAKA</span>
-          <p className="text-[10px] text-slate-400 uppercase tracking-[0.3em] mt-1 font-bold">للعبايات والتجميل</p>
+          <span className="text-4xl font-black text-rose-600 tracking-tight">متجر الأناقة</span>
+          <p className="text-sm text-slate-400 mt-1 font-bold">للعبايات والتجميل</p>
         </div>
       </div>
 
@@ -27,7 +27,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
             {/* Mobile Menu Toggle */}
-            <button 
+            <button
               className="md:hidden p-2 text-slate-600"
               onClick={() => setIsOpen(!isOpen)}
             >
@@ -40,11 +40,10 @@ export default function Navbar() {
                 <a
                   key={link.name}
                   href={link.href}
-                  className={`text-sm font-bold transition-all pb-1 border-b-2 ${
-                    link.active 
-                      ? 'text-rose-600 border-rose-600' 
+                  className={`text-sm font-bold transition-all pb-1 border-b-2 ${link.active
+                      ? 'text-rose-600 border-rose-600'
                       : 'text-slate-600 border-transparent hover:text-rose-600 hover:border-rose-600'
-                  }`}
+                    }`}
                 >
                   {link.name}
                 </a>
