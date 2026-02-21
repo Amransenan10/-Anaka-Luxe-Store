@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply bg-white text-slate-900;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #fff1f2 0%, #fce7f3 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F9F6EE 100%);
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
